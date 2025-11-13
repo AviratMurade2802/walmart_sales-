@@ -49,7 +49,7 @@ README.md                     # Project documentation
 ## Contributors
 
 - Abhishek Shete (https://github.com/Abhishekshete0808)  
-- Shivam Chincholkar (https://github.com/Shivam22112)
+-  Avirat Murade ((https://github.com/AviratMurade2802)
 
 
 
